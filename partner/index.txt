@@ -51,3 +51,6 @@ YOKOHAMA V555.png
 YOKOHAMA V802.png
 YOKOHAMA W.DRIVE V905.png
 YOKOHAMA W.DRIVE WY01.png
+cloudinary/PROFILE_QUAD-7_xvqdfw.png
+cloudinary/PROFILE_QUAD-8_qgb3ll.png
+cloudinary/PROFILE_QUAD-9_m5dwho.png
